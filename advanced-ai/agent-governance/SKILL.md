@@ -6,7 +6,6 @@ dependencies: [agent-tool-contracts, agent-state-memory]
 metadata:
   book_chapters: "24, 25, 26"
   library: ""
-paths: ["**/*governance*.py", "**/*warden*.py", "**/*safety*.py", "**/*risk*.py"]
 ---
 # Agent Governance
 

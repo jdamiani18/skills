@@ -6,7 +6,6 @@ dependencies: [risk-metrics]
 metadata:
   book_chapters: "19"
   library: ""
-paths: ["**/*portfolio*.py", "**/*position*.py", "**/*risk*.py", "**/*optim*.py", "**/*exposure*.py", "**/*kill*.py", "**/*stress*.py"]
 ---
 # Stress Testing
 

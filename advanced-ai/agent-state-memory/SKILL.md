@@ -6,7 +6,6 @@ dependencies: [agent-tool-contracts]
 metadata:
   book_chapters: "24"
   library: ""
-paths: ["**/*agent*state*.py", "**/*memory*.py", "**/*trace*.py", "**/*checkpoint*.py"]
 ---
 # Agent State and Memory
 

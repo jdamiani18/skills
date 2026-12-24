@@ -6,7 +6,6 @@ dependencies: [lookahead-bias]
 metadata:
   book_chapters: "6, 7"
   library: "ml4t-diagnostic"
-paths: ["**/*cv*.py", "**/*valid*.py", "**/*eval*.py", "**/*drift*.py", "**/*sharpe*.py", "**/*shap*.py", "**/*stationar*.py", "**/*purge*.py", "**/*embargo*.py", "**/*walk_forward*.py"]
 ---
 # Purging and Embargo
 

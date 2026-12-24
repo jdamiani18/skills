@@ -6,7 +6,6 @@ dependencies: [risk-metrics]
 metadata:
   book_chapters: "19, 25"
   library: "ml4t-live"
-paths: ["**/*portfolio*.py", "**/*position*.py", "**/*risk*.py", "**/*optim*.py", "**/*exposure*.py", "**/*kill*.py", "**/*stress*.py"]
 ---
 # Kill Switch
 

@@ -6,7 +6,6 @@ dependencies: [fetch-data, validate-data]
 metadata:
   book_chapters: "2, 3"
   library: "ml4t-data"
-paths: ["**/*schema*.py", "**/*registry*.py", "**/*pipeline*.py", "**/*polars*.py", "**/*case_study*.py"]
 ---
 # Canonical Schema
 

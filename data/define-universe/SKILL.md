@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "2, 6"
   library: "ml4t-data"
-paths: ["**/*data*.py", "**/*fetch*.py", "**/*bars*.py", "**/*universe*.py", "**/*calendar*.py", "**/*futures*.py", "**/*export*.py", "**/*synthetic*.py"]
 ---
 # Define Universe
 

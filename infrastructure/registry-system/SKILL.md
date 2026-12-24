@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "11, 12"
   library: ""
-paths: ["**/*schema*.py", "**/*registry*.py", "**/*pipeline*.py", "**/*polars*.py", "**/*case_study*.py"]
 ---
 # Experiment Registry
 

@@ -6,7 +6,6 @@ dependencies: [kill-switch, drift-detection, risk-metrics]
 metadata:
   book_chapters: "25, 26"
   library: "ml4t-live"
-paths: ["**/*live*.py", "**/*deploy*.py", "**/*monitor*.py", "**/*govern*.py", "**/*mlops*.py", "**/*pipeline*.py"]
 ---
 # Monitoring and Alerting
 

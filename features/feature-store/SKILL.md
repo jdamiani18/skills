@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "8"
   library: "ml4t-engineer"
-paths: ["**/*feature*.py", "**/*label*.py", "**/*barrier*.py", "**/*store*.py", "**/*horizon*.py", "**/*meta_label*.py", "**/*microstructure*.py", "**/*regime*.py", "**/*selection*.py"]
 ---
 # Feature Store
 

@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "24"
   library: ""
-paths: ["**/*agent*tool*.py", "**/*tool_contract*.py", "**/*research_operator*.py"]
 ---
 # Agent Tool Contracts
 

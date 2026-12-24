@@ -6,7 +6,6 @@ dependencies: [fetch-data, triple-barrier, compute-features, run-backtest, regis
 metadata:
   book_chapters: "6, 7, 8, 11"
   library: ""
-paths: ["**/*schema*.py", "**/*registry*.py", "**/*pipeline*.py", "**/*polars*.py", "**/*case_study*.py"]
 ---
 # Case Study Artifact Pipeline
 

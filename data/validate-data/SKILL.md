@@ -6,7 +6,6 @@ dependencies: [fetch-data]
 metadata:
   book_chapters: "2, 3"
   library: "ml4t-data"
-paths: ["**/*data*.py", "**/*fetch*.py", "**/*bars*.py", "**/*universe*.py", "**/*calendar*.py", "**/*futures*.py", "**/*export*.py", "**/*synthetic*.py"]
 ---
 # Validate Data
 

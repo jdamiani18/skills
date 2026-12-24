@@ -6,7 +6,6 @@ dependencies: [cost-model]
 metadata:
   book_chapters: "16"
   library: "ml4t-backtest"
-paths: ["**/*backtest*.py", "**/*strategy*.py", "**/*engine*.py", "**/*broker*.py", "**/*cost*.py", "**/*regime*.py", "**/*tearsheet*.py"]
 ---
 # Event-Driven Backtesting
 

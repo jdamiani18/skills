@@ -6,7 +6,6 @@ dependencies: [lookahead-bias, point-in-time]
 metadata:
   book_chapters: "7, 15"
   library: ""
-paths: ["**/*causal*.py", "**/*dag*.py", "**/*dowhy*.py", "**/*econml*.py", "**/*dml*.py", "**/*refut*.py"]
 ---
 # Causal Identification
 

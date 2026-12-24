@@ -6,7 +6,6 @@ dependencies: [agent-state-memory]
 metadata:
   book_chapters: "24"
   library: ""
-paths: ["**/*multi_agent*.py", "**/*forecasting_pipeline*.py", "**/*adversarial_debate*.py"]
 ---
 # Multi-Agent Forecasting
 

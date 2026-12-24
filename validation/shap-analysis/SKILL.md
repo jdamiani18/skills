@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "12, 15"
   library: "ml4t-diagnostic"
-paths: ["**/*cv*.py", "**/*valid*.py", "**/*eval*.py", "**/*drift*.py", "**/*sharpe*.py", "**/*shap*.py", "**/*stationar*.py", "**/*purge*.py", "**/*embargo*.py", "**/*walk_forward*.py"]
 ---
 # SHAP Analysis
 

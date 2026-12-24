@@ -6,7 +6,6 @@ dependencies: [agent-tool-contracts, agent-state-memory, registry-system]
 metadata:
   book_chapters: "24"
   library: ""
-paths: ["**/*research_operator*.py", "**/*operator_artifacts*.json", "**/case_studies/**/*.py"]
 ---
 # Research Operator
 

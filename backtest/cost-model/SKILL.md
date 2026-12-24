@@ -6,7 +6,6 @@ dependencies: [transaction-costs]
 metadata:
   book_chapters: "18"
   library: "ml4t-backtest"
-paths: ["**/*backtest*.py", "**/*strategy*.py", "**/*engine*.py", "**/*broker*.py", "**/*cost*.py", "**/*regime*.py", "**/*tearsheet*.py"]
 ---
 # Backtest Cost Model
 

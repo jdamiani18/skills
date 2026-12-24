@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "19"
   library: "ml4t-diagnostic"
-paths: ["**/*portfolio*.py", "**/*position*.py", "**/*risk*.py", "**/*optim*.py", "**/*exposure*.py", "**/*kill*.py", "**/*stress*.py"]
 ---
 # Risk Metrics
 

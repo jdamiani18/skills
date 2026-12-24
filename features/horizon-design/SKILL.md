@@ -6,7 +6,6 @@ dependencies: [triple-barrier]
 metadata:
   book_chapters: "7"
   library: "ml4t-diagnostic"
-paths: ["**/*feature*.py", "**/*label*.py", "**/*barrier*.py", "**/*store*.py", "**/*horizon*.py", "**/*meta_label*.py", "**/*microstructure*.py", "**/*regime*.py", "**/*selection*.py"]
 ---
 # Horizon Design
 

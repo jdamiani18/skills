@@ -6,7 +6,6 @@ dependencies: []
 metadata:
   book_chapters: "2, 3"
   library: ""
-paths: ["**/*schema*.py", "**/*registry*.py", "**/*pipeline*.py", "**/*polars*.py", "**/*case_study*.py"]
 ---
 # Polars Patterns for Quant Finance
 

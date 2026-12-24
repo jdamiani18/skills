@@ -3,7 +3,6 @@ name: ml4t-latent-factors
 description: "Extract latent factors from return panels using PCA, IPCA, or autoencoders with proper noise diagnostics. Use when reducing dimensionality or discovering risk structure."
 when_to_use: "Use when building factor models from high-dimensional return or characteristic panels"
 dependencies: [lookahead-bias, walk-forward-cv]
-paths: ["**/*feature*.py", "**/*label*.py", "**/*barrier*.py", "**/*store*.py", "**/*horizon*.py", "**/*meta_label*.py", "**/*microstructure*.py", "**/*regime*.py", "**/*selection*.py"]
 metadata:
   book_chapters: "14"
   library: "ml4t-diagnostic"
